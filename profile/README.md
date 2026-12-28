@@ -2,7 +2,7 @@
 
 Penny is a wallet that pays **HTTP 402** requests (**x402** and **MPP** charges) in **USDC** on **Stellar testnet**, from a script or AI agent, a web app or a Chrome extension. You control it with a passkey instead of a seed phrase. Each device gets its own key and its own daily limit, **enforced on-chain** by your smart account. You can also limit a terminal to the sellers you approve.
 
-**[Try it live](https://penny-wallet-app.vercel.app)** · **[Watch the demo video](https://github.com/PennyWallet/Penny/releases/tag/demo-video)** (1:58) · [Demo shops](https://penny-shops.vercel.app) · [Chrome extension](https://github.com/PennyWallet/Penny/releases/tag/extension-testnet) · [Accept Penny in your shop](https://github.com/PennyWallet/Penny/blob/main/docs/accept-penny.md)
+**[Try it live](https://penny-wallet-app.vercel.app)** · **[Watch the demo video](https://github.com/PennyWallet/Penny/releases/tag/demo-video)** (2:18) · [Demo shops](https://penny-shops.vercel.app) · [Install the terminal](https://github.com/PennyWallet/Penny/releases/tag/stellar-pay-testnet) · [Chrome extension](https://github.com/PennyWallet/Penny/releases/tag/extension-testnet) · [Accept Penny in your shop](https://github.com/PennyWallet/Penny/blob/main/docs/accept-penny.md)
 
 > Built for Stellar Hacks: Full Orbit. Testnet only, and unaudited: nobody has audited Penny, its contract or the library versions it uses.
 
